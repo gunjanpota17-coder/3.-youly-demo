@@ -1,0 +1,828 @@
+[
+  {
+    "id": 1,
+    "name": "🧽 Dusting (🪟 Window & Door Dusting and 🌀 Fan Dusting)",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 2,
+    "name": "🧹 Sweeping & Mopping",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 3,
+    "name": "🍽️ Utensil Cleaning",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 4,
+    "name": "🍽️ Utensil Cleaning, Drying & Arrangement",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 5,
+    "name": "🍳 Kitchen Help",
+    "price": "₹179–₹279/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 6,
+    "name": "👨‍🍳 Cooking",
+    "price": "₹199–₹349/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 7,
+    "name": "👕 Laundry",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 8,
+    "name": "👔 Ironing & Clothes Folding and Organizing",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 9,
+    "name": "🛒 Grocery Arrangement",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 10,
+    "name": "🛋️ Room Organization & Bed Making",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 11,
+    "name": "🌿 Balcony Help (Dusting, Sweeping & Mopping and Plant Watering)",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 12,
+    "name": "🚿 Bathroom and Toilet Daily Cleaning and Organizing (Floor, Washbasin, Toilet Seat)",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 13,
+    "name": "🎉 Pre Guest Preparation and Home Organizing",
+    "price": "₹199–₹299/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 14,
+    "name": "🎉 Post Guest Preparation and Home Organizing",
+    "price": "₹199–₹299/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 15,
+    "name": "⏱️ Hourly Home Help",
+    "price": "₹149–₹249/hour",
+    "category": "Home Help",
+    "categoryIcon": "🏠"
+  },
+  {
+    "id": 16,
+    "name": "🏠 Full Home Deep Cleaning (Rooms, Hall, Kitchen, Bathroom and Toilet, Sofa, Mattress, Carpet and Rug, Window and Glass, Fan and Ceiling, Wall & Tile, Balcony & Terrace, Door & Frame, Curtain & Blind Cleaning, Wardrobe & Cabinet Deep Cleaning, Pet Area Cleaning, Staircase & Common Area Cleaning, Stain Removal) Not included - Appliance Cleaning and Chimney & Exhaust Cleaning",
+    "price": "₹2,499–₹4,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 17,
+    "name": "🍳 Kitchen Deep Cleaning",
+    "price": "₹799–₹1,799",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 18,
+    "name": "🚿 Bathroom Deep Cleaning",
+    "price": "₹399–₹699",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 19,
+    "name": "🛋️ Sofa Cleaning",
+    "price": "₹399–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 20,
+    "name": "🛏️ Mattress Cleaning",
+    "price": "₹299–₹799",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 21,
+    "name": "🧶 Carpet & Rug Cleaning",
+    "price": "₹299–₹999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 22,
+    "name": "🪟 Window & Glass Cleaning",
+    "price": "₹299–₹999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 23,
+    "name": "🌀 Fan & Ceiling Cleaning",
+    "price": "₹99–₹199 per fan / area પ્રમાણે",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 24,
+    "name": "🪑 Furniture Deep Cleaning",
+    "price": "₹299–₹999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 25,
+    "name": "🧊 Appliance Cleaning",
+    "price": "₹299–₹1,499 per appliance",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 26,
+    "name": "🌬️ Chimney & Exhaust Cleaning",
+    "price": "₹599–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 27,
+    "name": "🧱 Floor Deep Cleaning",
+    "price": "₹499–₹1,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 28,
+    "name": "🧽 Wall & Tile Cleaning",
+    "price": "₹399–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 29,
+    "name": "🌿 Balcony & Terrace Cleaning",
+    "price": "₹299–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 30,
+    "name": "🚪 Door & Frame Cleaning",
+    "price": "₹199–₹699",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 31,
+    "name": "🧺 Curtain & Blind Cleaning",
+    "price": "₹299–₹999 per set / area પ્રમાણે",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 32,
+    "name": "🛏️ Wardrobe & Cabinet Deep Cleaning",
+    "price": "₹399–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 33,
+    "name": "🐾 Pet Area Cleaning",
+    "price": "₹299–₹999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 34,
+    "name": "🏗️ Post-Construction Cleaning",
+    "price": "₹2,999–₹10,000+",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 35,
+    "name": "📦 Move-In / Move-Out Cleaning",
+    "price": "₹2,499–₹6,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 36,
+    "name": "🦠 Disinfection Services",
+    "price": "₹499–₹1,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 37,
+    "name": "🪜 Staircase & Common Area Cleaning",
+    "price": "₹499–₹3,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 38,
+    "name": "🧴 Stain Removal",
+    "price": "₹299–₹1,499",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 39,
+    "name": "🧹 Vacuum Cleaning",
+    "price": "₹299–₹799",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 40,
+    "name": "✨ Specialized Cleaning",
+    "price": "Inspection પછી quotation",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 41,
+    "name": "☀️ Solar Panel Cleaning",
+    "price": "₹499–₹1,999",
+    "category": "Cleaning Services",
+    "categoryIcon": "🧹"
+  },
+  {
+    "id": 42,
+    "name": "🚰 Plumbing Services (Bathroom Repair & Fittings)",
+    "price": "₹149–₹299 visit / basic job",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 43,
+    "name": "⚡ Electrical Services",
+    "price": "₹149–₹299 basic job",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 44,
+    "name": "❄️ AC Repair & Service",
+    "price": "₹299 inspection; service ₹499–₹899",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 45,
+    "name": "🧺 Washing Machine Repair",
+    "price": "₹199–₹349 inspection",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 46,
+    "name": "🧊 Refrigerator Repair",
+    "price": "₹199–₹349 inspection",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 47,
+    "name": "📺 TV Repair & Installation",
+    "price": "₹199–₹349 inspection / installation scope પ્રમાણે",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 48,
+    "name": "💧 RO & Water Purifier Service",
+    "price": "₹199–₹399 inspection / service",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 49,
+    "name": "🪚 Carpentry Services & Furniture Repair",
+    "price": "₹199–₹399 basic visit",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 50,
+    "name": "🔐 Door & Lock Repair",
+    "price": "₹149–₹399",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 51,
+    "name": "🎨 Painting Services",
+    "price": "Site quotation; નાના jobs ₹499થી",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 52,
+    "name": "🧱 Wall & Tile Repair",
+    "price": "₹299થી; scope પ્રમાણે",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 53,
+    "name": "🛠️ Drilling & Wall Mounting",
+    "price": "₹129–₹399 per job",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 54,
+    "name": "🍽️ Kitchen Repair & Fittings",
+    "price": "₹199–₹399 visit",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 55,
+    "name": "🔥 Geyser Repair & Installation",
+    "price": "₹199–₹349 inspection; installation અલગ",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 56,
+    "name": "🔌 Appliance Repair",
+    "price": "₹199–₹399 inspection",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 57,
+    "name": "🐜 Pest Control",
+    "price": "₹499–₹1,999; વિસ્તાર અને pest પ્રમાણે",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 58,
+    "name": "🏠 Roof & Ceiling Repair",
+    "price": "Inspection પછી quotation",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 59,
+    "name": "🚰 Water Tank Services",
+    "price": "₹499–₹1,499",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 60,
+    "name": "🔔 Doorbell & Smart Home Installation",
+    "price": "₹199–₹599",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 61,
+    "name": "🪟 Window & Glass Repair",
+    "price": "₹199થી inspection; glass/material અલગ",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 62,
+    "name": "🔩 Grill & Metal Work",
+    "price": "Site quotation",
+    "category": "Repair & Maintenance",
+    "categoryIcon": "🛠️"
+  },
+  {
+    "id": 63,
+    "name": "🐕 Cat and Dog Walking",
+    "price": "₹149–₹299 per walk",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 64,
+    "name": "🛁 Pet Grooming, Hair Trimming & Styling",
+    "price": "₹499–₹1,999",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 65,
+    "name": "🐾 Pet Sitting",
+    "price": "₹199–₹499/hour",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 66,
+    "name": "🏠 Pet Home Visit",
+    "price": "₹199–₹399 per visit",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 67,
+    "name": "🥣 Pet Feeding Services",
+    "price": "₹149–₹299 per visit",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 68,
+    "name": "🐶 Pet Daycare",
+    "price": "₹399–₹999/day",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 69,
+    "name": "🩺 Veterinary Consultation",
+    "price": "₹300–₹800 per consultation",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 70,
+    "name": "🚕 Pet Taxi & Transportation",
+    "price": "₹199–₹699 per trip",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 71,
+    "name": "🛍️ Pet Food, Supplies & Accessories",
+    "price": "Product price + applicable margin",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 72,
+    "name": "🧹 Pet Waste & Litter Cleaning",
+    "price": "₹199–₹499",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 73,
+    "name": "🦷 Pet Dental Care",
+    "price": "Qualified veterinary providerનો quotation",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 74,
+    "name": "🏡 Pet Adoption Assistance",
+    "price": "₹0–₹499 service fee, સેવા પ્રમાણે",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 75,
+    "name": "📸 Pet Photography",
+    "price": "₹999–₹3,999",
+    "category": "Pet Care",
+    "categoryIcon": "🐾"
+  },
+  {
+    "id": 76,
+    "name": "🎉 Pet Birthday & Events",
+    "price": "₹1,499–₹7,999+",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 77,
+    "name": "💆‍♀️ Facial & Clean-Up",
+    "price": "₹499–₹1,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 78,
+    "name": "🧵 Waxing Services",
+    "price": "₹99–₹1,499, body area પ્રમાણે",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 79,
+    "name": "🪒 Threading Services",
+    "price": "₹49–₹199",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 80,
+    "name": "💅 Manicure & Pedicure",
+    "price": "₹399–₹1,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 81,
+    "name": "💇‍♀️ Haircut & Hairstyling",
+    "price": "₹199–₹799",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 82,
+    "name": "🧴 Hair Spa & Hair Care",
+    "price": "₹499–₹1,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 83,
+    "name": "🎨 Hair Colouring",
+    "price": "₹499–₹2,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 84,
+    "name": "💄 Makeup Services",
+    "price": "₹799–₹2,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 85,
+    "name": "👰 Bridal Makeup",
+    "price": "₹5,000–₹20,000+",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 86,
+    "name": "💍 Engagement & Party Makeup",
+    "price": "₹1,499–₹5,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 87,
+    "name": "🌿 Skin Care Treatments",
+    "price": "₹499–₹2,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 88,
+    "name": "👁️ Eye Makeup & Lash Services",
+    "price": "₹299–₹1,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 89,
+    "name": "💅 Nail Art & Nail Extensions",
+    "price": "₹499–₹2,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 90,
+    "name": "🦶 Foot Care",
+    "price": "₹299–₹999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 91,
+    "name": "🧖‍♀️ Body Polishing & Scrub",
+    "price": "₹999–₹2,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 92,
+    "name": "🧘‍♀️ Relaxation Massage",
+    "price": "₹799–₹1,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 93,
+    "name": "🧔 Men's Grooming",
+    "price": "₹199–₹999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 94,
+    "name": "🪒 Beard Styling & Shaving",
+    "price": "₹99–₹399",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 95,
+    "name": "🧔‍♂️ Men's Facial & Skin Care",
+    "price": "₹399–₹1,499",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 96,
+    "name": "💇 Hair Straightening & Styling",
+    "price": "₹799–₹3,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 97,
+    "name": "🌸 Pre-Bridal Packages",
+    "price": "₹2,999–₹14,999",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 98,
+    "name": "🧒 Kids Haircut",
+    "price": "₹149–₹399",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 99,
+    "name": "🧕 Saree Draping & Dupatta Styling",
+    "price": "₹299–₹799",
+    "category": "Beauty & Personal Care",
+    "categoryIcon": "💅"
+  },
+  {
+    "id": 100,
+    "name": "🎭 Special Occasion Grooming",
+    "price": "₹499–₹2,499",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 101,
+    "name": "🎉 Pre-Party Cleaning",
+    "price": "₹499–₹1,499",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 102,
+    "name": "🧹 After-Party Cleaning",
+    "price": "₹799–₹2,499",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 103,
+    "name": "🪴 Plant Care & Gardening",
+    "price": "₹299–₹999 per visit",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 104,
+    "name": "🚗 Car Cleaning",
+    "price": "₹299–₹999",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 105,
+    "name": "🏍️ Bike Cleaning",
+    "price": "₹99–₹299",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 106,
+    "name": "🌿 Mehndi Services",
+    "price": "₹299–₹4,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 107,
+    "name": "👗 Outfit Rental",
+    "price": "₹299–₹2,999+ per rental",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 108,
+    "name": "🎂 Birthday Celebration",
+    "price": "₹1,999–₹9,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 109,
+    "name": "💖 Anniversary Celebration",
+    "price": "₹1,999–₹9,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 110,
+    "name": "🍼 Baby Shower Celebration",
+    "price": "₹4,999–₹24,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 111,
+    "name": "💍 Wedding Celebration",
+    "price": "₹9,999થી આગળ, quotation પ્રમાણે",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 112,
+    "name": "🌹 Room Decoration",
+    "price": "₹999–₹5,999",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 113,
+    "name": "📸 Event Photography",
+    "price": "₹2,999–₹15,000+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 114,
+    "name": "🪑 Event Setup & Decoration",
+    "price": "₹1,999–₹19,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 115,
+    "name": "🧑‍🍳 Temporary Cook for Events",
+    "price": "₹499–₹1,499 per event / scope પ્રમાણે",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 116,
+    "name": "🧹 Post-Event Cleanup",
+    "price": "₹799–₹3,999",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 117,
+    "name": "🎭 Festival Decoration",
+    "price": "₹999–₹9,999+",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  },
+  {
+    "id": 118,
+    "name": "📦 Temporary Packing & Unpacking Help",
+    "price": "₹199–₹299/hour",
+    "category": "Special / One-time Help",
+    "categoryIcon": "🎉"
+  }
+]
